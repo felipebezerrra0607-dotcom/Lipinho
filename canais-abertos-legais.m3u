@@ -1,0 +1,98 @@
+#EXTM3U
+
+############################
+# 🇧🇷 BRASIL – CANAIS ABERTOS
+############################
+
+#EXTINF:-1 group-title="Brasil | Abertos",TV Brasil
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+
+#EXTINF:-1 group-title="Brasil | Abertos",Canal Gov
+https://canalgov-live.ebc.com.br/index.m3u8
+
+#EXTINF:-1 group-title="Brasil | Abertos",TV Cultura
+https://cultura-live.cdn.upx.com/playlist.m3u8
+
+#EXTINF:-1 group-title="Brasil | Abertos",TV Senado
+https://streaming12.senado.leg.br/tvsenado/tvsenado.m3u8
+
+#EXTINF:-1 group-title="Brasil | Abertos",TV Câmara
+https://stream3.camara.leg.br/tv1/manifest.m3u8
+
+#EXTINF:-1 group-title="Brasil | Abertos",TV Justiça
+https://streaming.stf.jus.br/tvjustica/tvjustica.m3u8
+
+#EXTINF:-1 group-title="Brasil | Abertos",Rede Minas
+https://rm-live.redeminas.tv/live.m3u8
+
+#EXTINF:-1 group-title="Brasil | Abertos",TVE Bahia
+https://streaming.tve.ba.gov.br/hls/tve.m3u8
+
+#EXTINF:-1 group-title="Brasil | Abertos",TVE RS
+https://streaming.procergs.com.br/tve/hls/tve.m3u8
+
+#EXTINF:-1 group-title="Brasil | Abertos",TV Paraná Turismo
+https://strm.pr.gov.br/turismo/turismo.m3u8
+
+#EXTINF:-1 group-title="Brasil | Abertos",TV UFSC
+https://live.ufsc.br/hls/tvufsc.m3u8
+
+############################
+# 🌎 INTERNACIONAL – NOTÍCIAS
+############################
+
+#EXTINF:-1 group-title="Internacional | Notícias",DW English
+https://dwstream1-lh.akamaihd.net/i/dwstream1_live@123556/master.m3u8
+
+#EXTINF:-1 group-title="Internacional | Notícias",DW Español
+https://dwstream3-lh.akamaihd.net/i/dwstream3_live@124403/master.m3u8
+
+#EXTINF:-1 group-title="Internacional | Notícias",France 24 English
+https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
+
+#EXTINF:-1 group-title="Internacional | Notícias",France 24 Español
+https://static.france24.com/live/F24_ES_LO_HLS/live_web.m3u8
+
+#EXTINF:-1 group-title="Internacional | Notícias",France 24 Français
+https://static.france24.com/live/F24_FR_LO_HLS/live_web.m3u8
+
+#EXTINF:-1 group-title="Internacional | Notícias",RT News
+https://rt-news-live.cdn.ngenix.net/live/smil:rtnews.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="Internacional | Notícias",NHK World
+https://nhkworld.webcdn.stream.ne.jp/www11/nhkworld/playlist.m3u8
+
+#EXTINF:-1 group-title="Internacional | Notícias",Al Jazeera English
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+
+############################
+# 🎬 INTERNACIONAL – FAST TV
+############################
+
+#EXTINF:-1 group-title="Internacional | FAST TV",Pluto TV Cine
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f1ef1a8cec6be00072a7ac9/master.m3u8
+
+#EXTINF:-1 group-title="Internacional | FAST TV",Pluto TV Séries
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f1ef1b0d3a99c0007b3fbd7/master.m3u8
+
+#EXTINF:-1 group-title="Internacional | FAST TV",Pluto TV Anime
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f4d3d06fbf1b10007844b03/master.m3u8
+
+#EXTINF:-1 group-title="Internacional | FAST TV",Rakuten TV Action
+https://rakuten-action-1-eu.rakuten.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Internacional | FAST TV",Rakuten TV Drama
+https://rakuten-drama-1-eu.rakuten.wurl.tv/playlist.m3u8
+
+############################
+# 🌍 INTERNACIONAL – CULTURA / EDUCAÇÃO
+############################
+
+#EXTINF:-1 group-title="Internacional | Cultura",NASA TV
+https://ntv1-us.akamaized.net/hls/live/2011941/NASA-TV/master.m3u8
+
+#EXTINF:-1 group-title="Internacional | Cultura",UN Web TV
+https://bcliveunivsecure-lh.akamaihd.net/i/un150_A1@63827/master.m3u8
+
+#EXTINF:-1 group-title="Internacional | Cultura",TV5 Monde
+https://v3plusinfo.v3tv.uk/stream/index.m3u8
